@@ -8,6 +8,10 @@
 
 ---
 
+## 2026-12-29 — GitHub 계정 이름 변경
+
+`dostevskii` → `frwks-studio`. 이 저장소의 새 주소는 https://github.com/frwks-studio/bottari 이고, 이 PC의 원격 주소(origin)는 바꿨다. 옛 저장소 주소는 새 주소로 자동 연결된다. 다른 컴퓨터에서는 `git remote set-url origin https://github.com/frwks-studio/bottari.git`을 한 번 실행한다. 같은 날 GitHub `main`에 후원 안내와 `.github/FUNDING.yml`이 커밋되었으니 작업 전에 `git pull`한다.
+
 ## 2026-12-16 · v2 새 설계, 첫 실사용 (`v2-redesign` 브랜치, 미릴리스)
 
 **"Windows의 CLI 환경을 Linux에서 그대로 이어받는다"는 콘셉트만 남기고 새로
