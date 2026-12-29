@@ -149,7 +149,7 @@ Drive.
 You need Node.js 20 or newer (`node -v`) and a Google account.
 
 ```bash
-git clone https://github.com/dostevskii/bottari.git
+git clone https://github.com/frwks-studio/bottari.git
 cd bottari
 npm link                        # makes `bottari` available everywhere
 ```
@@ -200,7 +200,7 @@ Read [SECURITY.md](SECURITY.md) (Korean) before trusting it with anything you ca
 
 bottari is free and open source. If it saved you from setting up another machine by hand, you can buy its maker a coffee.
 
-**[♡ Sponsor on GitHub](https://github.com/sponsors/dostevskii)**
+**[♡ Sponsor on GitHub](https://github.com/sponsors/frwks-studio)**
 
 ---
 
@@ -337,7 +337,7 @@ docs/                # 동기화 모델, 인수인계 문서, 스크린샷
 Node.js 20 이상(`node -v`)과 Google 계정이 필요합니다.
 
 ```bash
-git clone https://github.com/dostevskii/bottari.git
+git clone https://github.com/frwks-studio/bottari.git
 cd bottari
 npm link                        # 어디서나 `bottari` 명령을 쓸 수 있게 함
 ```
@@ -388,7 +388,7 @@ npm run pii                     # 개인정보 검사
 
 bottari는 무료 오픈소스입니다. 새 컴퓨터를 다시 설정하는 수고를 덜어 드렸다면 만든 사람에게 커피 한 잔을 후원해 주세요.
 
-**[♡ GitHub에서 후원하기](https://github.com/sponsors/dostevskii)**
+**[♡ GitHub에서 후원하기](https://github.com/sponsors/frwks-studio)**
 
 ---
 

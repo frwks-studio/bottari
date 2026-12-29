@@ -31,10 +31,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dostevskii/bottari.git"
+    "url": "git+https://github.com/frwks-studio/bottari.git"
   },
-  "homepage": "https://github.com/dostevskii/bottari#readme",
-  "bugs": { "url": "https://github.com/dostevskii/bottari/issues" },
+  "homepage": "https://github.com/frwks-studio/bottari#readme",
+  "bugs": { "url": "https://github.com/frwks-studio/bottari/issues" },
   "author": "John HB <producer@frwks.studio>",
   "license": "GPL-3.0-only"
 }
