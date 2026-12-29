@@ -196,6 +196,12 @@ npm run pii                     # personal-information check
 
 Read [SECURITY.md](SECURITY.md) (Korean) before trusting it with anything you cannot lose.
 
+## Support
+
+bottari is free and open source. If it saved you from setting up another machine by hand, you can buy its maker a coffee.
+
+**[♡ Sponsor on GitHub](https://github.com/sponsors/dostevskii)**
+
 ---
 
 # 한국어
@@ -377,6 +383,12 @@ npm run pii                     # 개인정보 검사
 - 설계 문서는 한국어로만 있습니다
 
 잃으면 안 되는 것을 맡기기 전에 [SECURITY.md](SECURITY.md)를 읽어 보세요.
+
+## 후원
+
+bottari는 무료 오픈소스입니다. 새 컴퓨터를 다시 설정하는 수고를 덜어 드렸다면 만든 사람에게 커피 한 잔을 후원해 주세요.
+
+**[♡ GitHub에서 후원하기](https://github.com/sponsors/dostevskii)**
 
 ---
 
