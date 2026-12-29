@@ -38,7 +38,7 @@ Drive**에 암호화된 보따리로 올라갑니다. 클라우드에는 암호�
 확인합니다.
 
 ```bash
-git clone -b v2-redesign https://github.com/dostevskii/bottari.git
+git clone -b v2-redesign https://github.com/frwks-studio/bottari.git
 cd bottari
 npm link          # 어디서든 `bottari` 명령을 쓸 수 있게 합니다
 ```

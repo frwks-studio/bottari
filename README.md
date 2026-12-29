@@ -42,7 +42,7 @@ You need **Node.js 22 or newer**, **git** and a **Google account**. Check
 Node with `node -v`.
 
 ```bash
-git clone -b v2-redesign https://github.com/dostevskii/bottari.git
+git clone -b v2-redesign https://github.com/frwks-studio/bottari.git
 cd bottari
 npm link          # makes `bottari` available everywhere
 ```
