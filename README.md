@@ -200,7 +200,7 @@ Read [SECURITY.md](SECURITY.md) (Korean) before trusting it with anything you ca
 
 bottari is free and open source. If it saved you from setting up another machine by hand, you can buy its maker a coffee.
 
-**[♡ Sponsor on GitHub](https://github.com/sponsors/frwks-studio)**
+**[♡ Sponsor on GitHub](https://github.com/sponsors/frwks-studio)** · **[☕ Buy Me a Coffee](https://buymeacoffee.com/frwks.studio)**
 
 ---
 
@@ -388,7 +388,7 @@ npm run pii                     # 개인정보 검사
 
 bottari는 무료 오픈소스입니다. 새 컴퓨터를 다시 설정하는 수고를 덜어 드렸다면 만든 사람에게 커피 한 잔을 후원해 주세요.
 
-**[♡ GitHub에서 후원하기](https://github.com/sponsors/frwks-studio)**
+**[♡ GitHub에서 후원하기](https://github.com/sponsors/frwks-studio)** · **[☕ Buy Me a Coffee에서 후원하기](https://buymeacoffee.com/frwks.studio)**
 
 ---
 
